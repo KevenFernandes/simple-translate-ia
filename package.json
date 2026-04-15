@@ -1,0 +1,23 @@
+{
+  "name": "translate-ia",
+  "version": "1.0.0",
+  "description": "primeira vez implementando ia",
+  "keywords": [
+    "ia",
+    "translate",
+    "deepseek"
+  ],
+  "license": "ISC",
+  "author": "Keven Fernandes",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "tdz": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@google/genai": "^1.50.1",
+    "@google/generative-ai": "^0.24.1",
+    "dotenv": "^17.4.2"
+  }
+}
